@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gridy Art Blog</title>
+
+    <!-- font awesome icons cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css" crossorigin="anonymous" />
+
+    <!-- swiper slider css file -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/6.4.5/swiper-bundle.min.css" crossorigin="anonymous" />
+
+    <!-- custom style.css file -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- Header -->
+<header id="header" class="shadow bg-light">
+    <nav class="container navbar">
+        <a href="/index.html" class="nav-brand text-dark">Gridy</a>
+        <button class="toggle-button"><span><i class="fas fa-bars"></i></span></button>
+        <div class="collapse">
+            <ul class="navbar-nav">
+                <a href="#" class="nav-link">Home</a>
+                <a href="#" class="nav-link">Blog</a>
+                <a href="#" class="nav-link">Pages</a>
+                <a href="#" class="nav-link">Categories</a>
+                <a href="#" class="nav-link">About</a>
+                <a href="#" class="nav-link">Contact</a>
+            </ul>
+        </div>
+        <div class="collapse">
+            <ul class="navbar-nav">
+                <div class="search-box">
+                    <a href="#" class="nav-link"><i class="fas fa-search"></i></a>
+                </div>
+                <a href="#" class="nav-link"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="nav-link"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="nav-link"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="nav-link"><i class="fab fa-dribbble"></i></a>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+<!-- Main Content -->
+<main id="site-main" class="container mt-4">
+
+    <div class="row">
+        <!-- Main Post -->
+        <div class="col-md-8">
+            <article id="post">
+                <div class="headings text-center mb-3">
+                    <div class="category">
+                        <a href="#" class="nav-link">Art & Dance</a>
+                    </div>
+                    <h2 class="text-dark display-1">Bharatanatyam Painting Inspiration</h2>
+                    <div class="meta">
+                        <a href="#" class="display-2 text-secondary px-1">
+                            <i class="fas fa-user text-primary"></i> Artist: John Stephens
+                        </a>
+                        <a href="#" class="display-2 text-secondary px-1">
+                            <i class="fas fa-clock text-primary"></i> Jan 20, 2026
+                        </a>
+                        <a href="#" class="display-2 text-secondary px-1">
+                            <i class="fas fa-comments text-primary"></i> 12
+                        </a>
+                    </div>
+                </div>
+
+                <div class="thumbnail mb-3">
+                    <img src="./assets/img1.jpg" class="img-fluid" alt="Bharatanatyam Painting">
+                </div>
+
+                <div class="content text-dark display-2 secondary-title mt-3">
+                    <p>
+                        This painting represents the elegance and grace of Bharatanatyam dance. The brush strokes capture the movement and cultural essence of the art form.
+                    </p>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum itaque blanditiis adipisci aliquam dolore consequuntur fuga sed consectetur quas perspiciatis?  
+                        This painting is part of our exclusive gallery of drawings and digital art inspired by traditional dances.
+                    </p>
+                    <p>
+                        You can explore more artworks in our gallery and see the creative interpretations of traditional art forms by talented artists.
+                    </p>
+                </div>
+
+                <!-- Post Tags -->
+                <div class="post-tags d-flex flex-wrap mt-3">
+                    <a href="#" class="nav-link btn bg-light">Painting</a>
+                    <a href="#" class="nav-link btn bg-light">Dance</a>
+                    <a href="#" class="nav-link btn bg-light">Art</a>
+                </div>
+            </article>
+        </div>
+
+        <!-- Sidebar -->
+        <div class="col-md-4">
+            <aside id="sidebar">
+
+                <!-- Categories -->
+                <section class="categories mb-4">
+                    <h2 class="text-dark">Categories</h2>
+                    <a href="#" class="d-flex justify-content-between text-dark"><span>Paintings</span><span>5</span></a>
+                    <a href="#" class="d-flex justify-content-between text-dark"><span>Drawings</span><span>8</span></a>
+                    <a href="#" class="d-flex justify-content-between text-dark"><span>Sketches</span><span>3</span></a>
+                    <a href="#" class="d-flex justify-content-between text-dark"><span>Digital Art</span><span>2</span></a>
+                </section>
+
+                <!-- Trending Posts -->
+                <section class="trending-post mb-4">
+                    <h2 class="text-dark">Trending Artworks</h2>
+                    <div class="d-flex flex-column">
+                        <article class="d-flex mb-2">
+                            <img src="./assets/img2.jpg" width="80" alt="Village Drawing" class="me-2">
+                            <div>
+                                <a href="#" class="text-dark display-2">Village Landscape Drawing</a>
+                                <p class="text-secondary display-3"><i class="far fa-clock text-primary"></i> Jan 20, 2026</p>
+                            </div>
+                        </article>
+                        <article class="d-flex mb-2">
+                            <img src="./assets/img3.jpg" width="80" alt="House with Tree Drawing" class="me-2">
+                            <div>
+                                <a href="#" class="text-dark display-2">House Surrounded by Trees</a>
+                                <p class="text-secondary display-3"><i class="far fa-clock text-primary"></i> Jan 20, 2026</p>
+                            </div>
+                        </article>
+                        <article class="d-flex mb-2">
+                            <img src="./assets/img4.jpg" width="80" alt="Night Tree Table Drawing" class="me-2">
+                            <div>
+                                <a href="#" class="text-dark display-2">Tree and Table in Darkness</a>
+                                <p class="text-secondary display-3"><i class="far fa-clock text-primary"></i> Jan 20, 2026</p>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+            </aside>
+        </div>
+    </div>
+
+    <!-- Swiper Slider -->
+    <section class="slider mt-5">
+        <div class="swiper-container">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="./assets/slider/img1.jpg" class="img-fluid" alt="Bharatanatyam Painting"></div>
+                <div class="swiper-slide"><img src="./assets/slider/img2.jpg" class="img-fluid" alt="Village Drawing"></div>
+                <div class="swiper-slide"><img src="./assets/slider/img3.jpg" class="img-fluid" alt="House Tree Drawing"></div>
+                <div class="swiper-slide"><img src="./assets/slider/img4.jpg" class="img-fluid" alt="Tree Table Night"></div>
+                <div class="swiper-slide"><img src="./assets/slider/img5.jpg" class="img-fluid" alt="Panda Painting"></div>
+                <div class="swiper-slide"><img src="./assets/slider/img6.jpg" class="img-fluid" alt="Boat River Painting"></div>
+                <div class="swiper-slide"><img src="./assets/slider/img7.jpg" class="img-fluid" alt="Butterfly Painting"></div>
+                <div class="swiper-slide"><img src="./assets/slider/img8.jpg" class="img-fluid" alt="God Vinayagar Painting"></div>
+                <div class="swiper-slide"><img src="./assets/slider/img9.jpg" class="img-fluid" alt="Bird Painting"></div>
+                <div class="swiper-slide"><img src="./assets/slider/img10.jpg" class="img-fluid" alt="Insect Drawing"></div>
+                <div class="swiper-slide"><img src="./assets/slider/img11.jpg" class="img-fluid" alt="Rabbit Drawing"></div>
+                <div class="swiper-slide"><img src="./assets/slider/img12.jpg" class="img-fluid" alt="Rose Drawing"></div>
+                <div class="swiper-slide"><img src="./assets/slider/img13.jpg" class="img-fluid" alt="Sita and Rama Painting"></div>
+                <div class="swiper-slide"><img src="./assets/slider/img14.jpg" class="img-fluid" alt="Sita and Rama Painting"></div>
+            </div>
+            <!-- Pagination -->
+            <div class="swiper-pagination"></div>
+            <!-- Navigation -->
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+        </div>
+    </section>
+
+</main>
+
+<!-- Footer -->
+<footer id="footer" class="pt-5 pb-3 bg-light">
+    <div class="container">
+        <div class="row mb-4">
+            <div class="col-md-4 mb-3">
+                <h2 class="text-dark">About Us</h2>
+                <p class="text-secondary mt-2">
+                    Gridy Art Gallery showcases original paintings and drawings from talented artists.
+                </p>
+                <address class="text-secondary"><i class="fas fa-map-marker-alt text-primary"></i> 5 South Main Street, Los Angeles, ZZ-96110 USA</address>
+                <div class="phone text-secondary"><i class="fas fa-mobile text-primary"></i> 125-896-485</div>
+                <div class="email text-secondary"><i class="fas fa-envelope text-primary"></i> artsupport@gmail.com</div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <h2 class="text-dark">Featured Artwork</h2>
+                <div class="d-flex flex-column">
+                    <a href="#" class="d-flex mb-2">
+                        <img src="./assets/img1.jpg" width="80" alt="Bharatanatyam">
+                        <div class="px-2">
+                            <a href="#" class="text-dark display-2">Bharatanatyam Painting</a>
+                            <p class="text-secondary display-3"><i class="far fa-clock text-primary"></i> Jan 20, 2026</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <h2 class="text-dark">Tags</h2>
+                <div class="d-flex flex-wrap mb-3">
+                    <a href="#" class="nav-link btn bg-light m-1 text-dark">Painting</a>
+                    <a href="#" class="nav-link btn bg-light m-1 text-dark">Drawing</a>
+                    <a href="#" class="nav-link btn bg-light m-1 text-dark">Art</a>
+                </div>
+                <h2 class="text-dark">Social</h2>
+                <div class="d-flex flex-wrap">
+                    <a href="#" class="nav-link btn bg-light m-1 text-dark"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="nav-link btn bg-light m-1 text-dark"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="nav-link btn bg-light m-1 text-dark"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-4">
+            <p class="text-secondary display-2">&copy; 2026 <a href="#" class="text-primary">Gridy Art Gallery</a> - All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Swiper JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/6.4.5/swiper-bundle.min.js"></script>
+<script>
+  var swiper = new Swiper('.swiper-container', {
+    loop: true,
+    autoplay: { delay: 3000 },
+    pagination: { el: '.swiper-pagination', clickable: true },
+    navigation: { nextEl: '.swiper-button-next', prevEl: '.swiper-button-prev' },
+  });
+</script>
+
+</body>
+</html>
